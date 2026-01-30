@@ -1,0 +1,8 @@
+venv/
+logs/
+ANIME_RECOMMENDER.egg-info/
+.env
+commandsfornewenvwithpython.txt
+__pycache__/
+*.pyc
+*.pyo
